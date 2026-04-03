@@ -11,7 +11,7 @@ export const mockTransactions = [
   {
     id: '2',
     date: '2024-01-16',
-    description: 'Grocery Store',
+    description: 'Zomato,Swiggy',
     category: 'Food',
     amount: 156.32,
     type: 'expense',
@@ -47,7 +47,7 @@ export const mockTransactions = [
   {
     id: '6',
     date: '2024-01-20',
-    description: 'Gas Station',
+    description: 'E-20 Petrol',
     category: 'Transport',
     amount: 45.00,
     type: 'expense',
